@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import profileImg from "../assets/profile.jpg";
+import profileImg from "../assets/profile.jpeg";
 import About from "./About";
 import Contact from "./Contact";
 import Projects from "./Projects";
